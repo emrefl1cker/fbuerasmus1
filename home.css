@@ -7,22 +7,37 @@
 /* 1. DUYURULAR BÖLÜMÜ */
 .announcements-section {
     position: relative;
-    padding: 80px 30px;
-    background: var(--fbu-blue);
-    border-top: 10px solid var(--fbu-yellow);
-    border-bottom: 10px solid var(--fbu-yellow);
-    z-index: 1;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 90px 30px;
+    background: linear-gradient(135deg, #0a3d7a 0%, #0f4c93 100%);   /* görsel yoksa görünen zemin */
 }
-.announcements-section .section-header { border-bottom-color: var(--fbu-yellow); }
-.announcements-section .section-header h2,
-.announcements-section .programs-lead { color: #fff; }
+/* Arka plan görseli: assets/img/hero-bg.jpg (önerilen 2560×1200). Hafif blur ile içerikten ayrışır. */
+.announcements-section::before {
+    content: '';
+    position: absolute;
+    inset: -14px;                       /* blur kenarlarının beyaz görünmemesi için taşırılır */
+    z-index: -2;
+    background: url('assets/img/hero-bg.jpg') center / cover no-repeat;
+    filter: blur(3px);
+}
+/* Lacivert katman: yazıların okunması için görseli koyulaştırır */
+.announcements-section::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(900px 420px at 88% -8%, rgba(255, 255, 255, 0.12), transparent 65%),
+        linear-gradient(180deg, rgba(8, 45, 92, 0.80) 0%, rgba(10, 61, 122, 0.88) 100%);
+}
+.announcements-section .section-header { border-bottom-color: rgba(255, 255, 255, 0.45); }
+.announcements-section .section-header h2 { color: #fff; }
+.announcements-section .programs-lead { color: rgba(255, 255, 255, 0.92); }
 .announcements-container { max-width: 1400px; margin: 0 auto; position: relative; z-index: 2; }
 .announcements-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
 
-.prog-category { background: white; padding: 30px 25px; border-radius: 12px; box-shadow: 0 10px 30px rgba(10, 61, 122, 0.08); position: relative; }
-.prog-category:nth-child(1) { border-top: 6px solid var(--fbu-blue); }
-.prog-category:nth-child(2) { border-top: 6px solid var(--fbu-yellow); }
-.prog-category:nth-child(3) { border-top: 6px solid var(--fbu-blue); }
+.prog-category { background: white; padding: 30px 25px; border-radius: 14px; box-shadow: 0 18px 45px rgba(4, 22, 48, 0.35); position: relative; }
 
 .prog-title { font-size: 20px; font-weight: 800; color: var(--fbu-blue); margin: 0 0 18px 0; display: flex; align-items: center; gap: 12px; border-bottom: 2px solid var(--border-color); padding-bottom: 15px; }
 .prog-title::before { content: ''; display: inline-block; width: 12px; height: 12px; border-radius: 50%; }
