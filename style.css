@@ -1,0 +1,243 @@
+:root {
+    --fbu-blue: #0A3D7A;
+    --fbu-yellow: #FFC72C;
+    --bg-color: #f8fafc;
+    --text-dark: #1e293b;
+    --text-light: #64748b;
+    --border-color: #e2e8f0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    overflow-x: hidden;
+}
+
+/* HEADER & NAVIGATION */
+header {
+    background-color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-area { display: flex; align-items: center; gap: 12px; flex-shrink: 0; margin-right: 30px; text-decoration: none; }
+.logo-circle { width: 50px; height: 50px; background: var(--fbu-blue); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: white; font-weight: 800; font-size: 14px; }
+.header-logo { height: 45px; width: auto; object-fit: contain; }
+.logo-separator { width: 2px; height: 38px; background-color: var(--fbu-blue); opacity: 0.8; margin: 0 5px; }
+.logo-text { display: flex; flex-direction: column; justify-content: center; }
+.logo-title-top { font-size: 13px; font-weight: 500; color: var(--fbu-blue); letter-spacing: 0.5px; line-height: 1.2; }
+.logo-title-bottom { font-size: 15px; font-weight: 800; color: var(--fbu-blue); letter-spacing: 0.2px; line-height: 1.2; }
+
+.nav-list { display: flex; gap: 25px; list-style: none; margin: 0; padding: 0; align-items: center; flex-wrap: wrap; }
+.nav-item { position: relative; }
+.nav-link { text-decoration: none; color: var(--fbu-blue); font-weight: 700; font-size: 13px; text-transform: uppercase; padding: 10px 5px; transition: color 0.2s; }
+.nav-link:hover { color: var(--fbu-blue); box-shadow: inset 0 -3px 0 var(--fbu-yellow); }
+
+.dropdown-menu { display: none; position: absolute; top: 100%; left: 0; background: white; box-shadow: 0 10px 25px rgba(0,0,0,0.1); border-radius: 8px; min-width: 250px; flex-direction: column; padding: 10px 0; z-index: 200; border-top: 3px solid var(--fbu-yellow); }
+.nav-item:hover .dropdown-menu, .nav-item.open .dropdown-menu, .nav-item:has(.dropdown-item:focus-visible) .dropdown-menu { display: flex; }
+.dropdown-item { padding: 12px 20px; text-decoration: none; color: var(--fbu-blue); font-size: 13px; font-weight: 600; border-bottom: 1px solid #f1f5f9; transition: background 0.2s; }
+.dropdown-item:last-child { border-bottom: none; }
+.dropdown-item:hover { background-color: #e8eff8; color: var(--fbu-blue); }
+
+/* DİL SEÇENEĞİ */
+.lang-switch { display: flex; align-items: center; gap: 12px; margin-left: 20px; padding-left: 20px; border-left: 2px solid var(--border-color); }
+.lang-switch a { text-decoration: none; font-size: 14px; font-weight: 800; color: var(--text-light); transition: color 0.3s; }
+.lang-switch a.active { color: var(--fbu-blue); }
+.lang-switch a:hover:not(.active) { color: var(--fbu-blue); text-decoration: underline; }
+
+/* FOOTER */
+.site-footer { background-color: var(--fbu-blue); color: white; padding: 60px 40px 30px 40px; }
+.footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 40px; }
+.footer-col h3 { color: var(--fbu-yellow); font-size: 20px; margin: 0 0 25px 0; font-weight: 700; }
+.footer-col p { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.8); margin: 0 0 15px 0; display: flex; align-items: flex-start; gap: 15px; }
+.footer-icon { font-size: 20px; margin-top: 2px; }
+.footer-bottom { text-align: center; padding-top: 30px; font-size: 13px; color: rgba(255,255,255,0.78); }
+
+/* MOBİL MENÜ */
+.menu-toggle { display: none; background: none; border: none; font-size: 26px; color: var(--fbu-blue); cursor: pointer; padding: 5px; }
+
+@media (max-width: 1024px) {
+    .menu-toggle { display: block; }
+    .nav-list { display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; flex-direction: column; align-items: flex-start; padding: 10px 20px 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.08); }
+    .nav-list.open { display: flex; }
+    .nav-item { width: 100%; }
+    .dropdown-menu { position: static; box-shadow: none; border-top: none; padding-left: 15px; min-width: 0; }
+    .lang-switch { margin-left: 0; padding-left: 0; border-left: none; margin-top: 10px; }
+
+    /* Logo yazısını mobilde gizle (Alan darlığı için) */
+    .logo-separator, .logo-text { display: none; }
+}
+
+/* === ALT SAYFALAR İÇİN YENİ EKLENEN ORTAK STİLLER === */
+
+/* Bahsettiğim "Page Header" (Sayfa Başlığı) Şeridi */
+.page-header {
+    background-color: var(--fbu-blue);
+    color: white;
+    padding: 60px 30px;
+    text-align: center;
+    position: relative;
+    border-bottom: 5px solid var(--fbu-yellow);
+}
+.page-header h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+/* İçerik Alanı Konteyneri */
+.page-content {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    line-height: 1.8;
+}
+
+.page-content h2 {
+    color: var(--fbu-blue);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.page-content p {
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+/* Standart İndirme/Link Butonu */
+.fbu-btn {
+    display: inline-block;
+    background: var(--fbu-blue);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.3s;
+    margin-top: 15px;
+}
+.fbu-btn:hover {
+    background: var(--fbu-yellow);
+    color: var(--fbu-blue);
+}
+
+/* SAYFA İÇİ HIZLI MENÜ (kategori çipleri) */
+.quick-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 35px 0; }
+.quick-nav a { background: var(--bg-color); border: 1px solid var(--border-color); color: var(--fbu-blue); font-weight: 700; font-size: 13px; padding: 10px 18px; border-radius: 30px; text-decoration: none; transition: all 0.2s; }
+.quick-nav a:hover { background: var(--fbu-blue); color: white; border-color: var(--fbu-blue); }
+
+/* İÇ BAŞLIK BLOKLARI (alt kategori sayfa içi bölümler) */
+.page-content h3 { color: var(--fbu-blue); font-size: 17px; margin: 30px 0 12px 0; }
+.page-content section { scroll-margin-top: 100px; margin-bottom: 45px; }
+.page-content section:last-child { margin-bottom: 0; }
+
+/* BİLGİ / NOT KUTUSU */
+.info-box { margin-top: 20px; padding: 20px; background-color: var(--bg-color); border-left: 4px solid var(--fbu-yellow); border-radius: 6px; font-size: 15px; }
+.info-box.placeholder { border-left-color: var(--fbu-blue); color: var(--text-light); font-style: italic; }
+
+/* STANDART TABLO */
+.table-wrapper { overflow-x: auto; margin: 10px 0 25px 0; }
+.fbu-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.fbu-table th, .fbu-table td { padding: 14px 18px; border: 1px solid var(--border-color); text-align: left; vertical-align: middle; }
+.fbu-table th { background: var(--fbu-blue); color: white; font-weight: 700; text-transform: uppercase; font-size: 12px; letter-spacing: 0.3px; }
+.fbu-table tr:nth-child(even) td { background: var(--bg-color); }
+
+/* PDF GÖSTERİM ALANI */
+.pdf-container {
+    width: 100%;
+    height: 800px; /* Masaüstünde rahat okunması için yüksek tutuyoruz */
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Mobilde yüksekliği biraz daha küçültelim ki ekranı tamamen kaplamasın */
+@media (max-width: 768px) {
+    .pdf-container {
+        height: 500px;
+    }
+}
+
+/* Satır grubu başlığı (rowspan'lı tablolar, ör. Seçim Komisyonu) */
+.fbu-table th.row-head { background: var(--bg-color); color: var(--fbu-blue); text-transform: none; font-size: 14px; letter-spacing: 0; width: 35%; }
+.fbu-table .row-sub { display: block; font-size: 12px; color: var(--text-light); font-weight: 500; margin-top: 2px; }
+.fbu-table.plain tr:nth-child(even) td { background: transparent; }
+
+/* Aktif sayfa göstergesi (components.js ekler) */
+.nav-link.active { color: var(--fbu-blue); box-shadow: inset 0 -3px 0 var(--fbu-yellow); }
+.dropdown-item.active { background: var(--bg-color); box-shadow: inset 3px 0 0 var(--fbu-yellow); }
+
+/* ERASMUS BELGELERİ: HEDEFLER VE PDF BAĞLANTILARI */
+.document-goals { padding-left: 24px; margin: 0 0 25px; color: var(--text-dark); }
+.document-goals li { padding-left: 3px; margin-bottom: 11px; }
+.document-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: -10px; }
+.document-actions .fbu-btn { margin-top: 15px; }
+
+/* AÇIKLAMA KUTULARI (AKTS vb.) */
+.process-intro { background: #f8fafc; border-left: 5px solid var(--fbu-blue); padding: 20px 25px; border-radius: 8px; margin-bottom: 30px; line-height: 1.7; color: var(--text-dark); font-size: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.03); }
+.info-alert { background: #e0f2fe; color: #075985; padding: 15px 20px; border-radius: 8px; font-weight: 500; margin-bottom: 20px; line-height: 1.6; border: 1px solid #bae6fd; }
+
+/* NOT DÖNÜŞÜM TABLOSU: koyu kenarlıklı, ortalı, sıkı tablo */
+.fbu-table.grade-table { border: 2px solid #94a3b8; font-size: 13px; }
+.fbu-table.grade-table th { border-color: #94a3b8; padding: 10px; text-align: center; text-transform: none; font-size: 13px; letter-spacing: 0; }
+.fbu-table.grade-table td { padding: 10px; text-align: center; font-weight: 500; border-color: #cbd5e1; }
+.fbu-table.grade-table tr:hover td { background: #f1f5f9; }
+.grade-pass { color: #166534; font-weight: 700; }
+.grade-fail { color: #991b1b; font-weight: 700; }
+
+/* ERİŞİLEBİLİRLİK */
+.skip-link { position: absolute; left: 12px; top: -80px; background: var(--fbu-blue); color: #fff; padding: 12px 18px; border-radius: 0 0 8px 8px; font-weight: 700; font-size: 14px; text-decoration: none; z-index: 300; }
+.skip-link:focus { top: 0; }
+
+/* Açılır menü butonu: <a> gibi görünür */
+button.nav-link { background: none; border: 0; font-family: inherit; line-height: inherit; cursor: pointer; }
+nav .nav-list { margin: 0; }
+
+/* Klavye odağı her zaman görünür (fare tıklamasında çıkmaz) */
+:focus-visible { outline: 3px solid var(--fbu-blue); outline-offset: 3px; }
+.site-footer :focus-visible, .page-header :focus-visible { outline-color: var(--fbu-yellow); }
+[tabindex="-1"]:focus { outline: none; }
+
+/* Hareketi azaltmak isteyenler için */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* SSS (SIK SORULAN SORULAR) */
+.faq-search { margin: 0 0 30px; }
+.faq-search label { display: block; font-size: 14px; font-weight: 700; color: var(--fbu-blue); margin-bottom: 8px; }
+.faq-search input { width: 100%; box-sizing: border-box; padding: 13px 16px; font: inherit; font-size: 15px; border: 2px solid var(--border-color); border-radius: 8px; background: #fff; color: var(--text-dark); }
+.faq-search input:focus { border-color: var(--fbu-blue); outline: none; box-shadow: 0 0 0 3px rgba(10, 61, 122, 0.15); }
+.faq-status { margin: 8px 0 0; font-size: 13px; color: var(--text-light); min-height: 1em; }
+.page-content .faq-cat h2 { margin-top: 0; }
+.faq-cat { margin-bottom: 45px; }
+.faq-item { border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 10px; background: #fff; }
+.faq-item[hidden], .faq-cat[hidden] { display: none; }
+.faq-item summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-size: 15px; color: var(--fbu-blue); line-height: 1.5; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; font-size: 22px; font-weight: 700; line-height: 1; flex-shrink: 0; }
+.faq-item[open] summary::after { content: '–'; }
+.faq-item[open] summary { border-bottom: 1px solid var(--border-color); background: var(--bg-color); border-radius: 8px 8px 0 0; }
+.faq-answer { padding: 16px 20px 6px; font-size: 14px; line-height: 1.75; }
+.faq-answer p { margin: 0 0 14px; }
+.faq-answer ul { margin: 0 0 14px; padding-left: 22px; }
+.faq-answer a { color: var(--fbu-blue); font-weight: 600; }
+
+/* Haber kartı: Instagram bağlantısı */
+.n-link { display: inline-block; margin-top: 12px; font-size: 13px; font-weight: 700; color: var(--fbu-blue); text-decoration: none; }
+.n-link:hover { text-decoration: underline; }

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uluslararası İş Birlikleri ve Değişim Programları</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="announcement.css">
+</head>
+<body>
+
+    <script src="components.js" data-part="header"></script>
+
+    <!-- 1. BÖLÜM: DUYURULAR & İLANLAR -->
+    <section class="announcements-section">
+        <div class="announcements-container">
+            <div class="section-header">
+                <h2>Değişim Programları ve Güncel İlanlar</h2>
+            </div>
+            <p class="programs-lead">Hangi program size uygun? Her programın kısa tanımını ve hemen altında güncel ilanlarını bulabilirsiniz.</p>
+
+            <div class="announcements-grid">
+                <article class="prog-category">
+                    <span class="prog-tag">Erasmus+ Program Ülkeleri</span>
+                    <h3 class="prog-title">KA131 Projesi</h3>
+                    <p class="prog-desc">Avrupa'daki Erasmus+ program ülkelerinde (AB üyesi ve programa dahil diğer ülkeler) anlaşmalı üniversitelerde öğrenim görme veya staj yapma imkânı. Personel için ders verme ve eğitim alma hareketliliğini de kapsar.</p>
+                    <div class="prog-sub">Güncel İlanlar</div>
+                    <div data-render="announcements-program" data-program="KA131" data-limit="3"></div>
+                </article>
+
+                <article class="prog-category">
+                    <span class="prog-tag">Erasmus+ Program Dışı Ülkeler</span>
+                    <h3 class="prog-title">KA171 Projesi</h3>
+                    <p class="prog-desc">Uluslararası Kredi Hareketliliği (ICM) kapsamında, program ülkeleri dışındaki ortak ülkelerde (ör. Batı Balkanlar, Asya, Afrika) yer alan üniversitelerle öğrenci ve personel değişimi.</p>
+                    <div class="prog-sub">Güncel İlanlar</div>
+                    <div data-render="announcements-program" data-program="KA171" data-limit="3"></div>
+                </article>
+
+                <article class="prog-category">
+                    <span class="prog-tag">İkili Anlaşma Bazlı</span>
+                    <h3 class="prog-title">Global Değişim</h3>
+                    <p class="prog-desc">Erasmus+ programının dışında, üniversitemizin dünyanın dört bir yanındaki üniversitelerle imzaladığı ikili anlaşmalar (MoU) çerçevesinde gerçekleşen öğrenci değişimi.</p>
+                    <div class="prog-sub">Güncel İlanlar</div>
+                    <div data-render="announcements-program" data-program="Global" data-limit="3"></div>
+                </article>
+            </div>
+
+            <!-- İLAN ARŞİVİ BUTONU -->
+            <div class="archive-wrapper">
+                <a href="duyurular-haberler.html" class="archive-btn">Tüm Duyurular ve İlan Arşivi ➔</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. HABERLER BÖLÜMÜ -->
+    <section class="news-section">
+        <div class="news-container">
+            <div class="section-header">
+                <h2>Haberler &amp; Etkinlikler</h2>
+            </div>
+
+            <div class="news-grid" data-render="news-home" data-limit="4"></div>
+
+            <!-- HABER ARŞİVİ BUTONU -->
+            <div class="archive-wrapper" style="margin-top: 30px;">
+                <a href="duyurular-haberler.html?tab=news" class="archive-btn" style="background: var(--fbu-yellow); color: var(--fbu-blue);">Tüm Haberleri Görüntüle ➔</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOGOLAR BÖLÜMÜ -->
+    <section style="background-color: #ffffff; padding: 40px 20px; text-align: center; border-top: 1px solid var(--border-color);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <img src="assets/img/partner-logos-tr.png" alt="Erasmus+ ve Kurum Logoları" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+        </div>
+    </section>
+
+    <script src="components.js" data-part="footer"></script>
+
+    <script src="data/ilanlar.js"></script>
+    <script src="data/duyurular.js"></script>
+    <script src="render.js"></script>
+    <script src="announcements.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
