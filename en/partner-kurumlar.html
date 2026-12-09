@@ -26,6 +26,7 @@
 <div class="page-content" style="max-width: 1200px;">
 <h2>Erasmus+ Inter-Institutional Agreements</h2>
 <p>Use the search and filters below to explore the institutions with which our university cooperates under Erasmus+ and other exchange programmes, along with available places and language requirements.</p>
+        <p class="data-updated" id="partnersUpdated" hidden></p>
 <!-- ==========================================================================
           ERASMUS+ ANLAŞMALARI WIDGET'I
           Sekmeler, filtreler, tablo başlığı ve arayüz metinleri partners-widget.js tarafından
@@ -49,10 +50,16 @@
 <script data-part="footer" src="../components.js"></script>
 <!-- Ortak JS Dosyası ve Menü İşlemleri -->
 <script src="../script.js"></script>
-<script src="../data/partners.js"></script>
+<script src="../data/partners-updated.js"></script>
+    <script src="../data/partners.js"></script>
 <script src="../data/partners-staff.js"></script>
     <script src="../data/agreements-public.js"></script>
 <script src="../data/terms-en.js"></script>
 <script src="../partners-widget.js"></script>
+<script>
+(function(){var el=document.getElementById('partnersUpdated'),v=window.FBU_PARTNERS_UPDATED;if(!el||!/^\d{4}-\d{2}-\d{2}$/.test(v||''))return;
+var d=new Date(v+'T12:00:00'),EN=/^en/i.test(document.documentElement.lang);
+el.textContent=(EN?'Last updated: ':'Son güncelleme: ')+d.toLocaleDateString(EN?'en-GB':'tr-TR',{day:'numeric',month:'long',year:'numeric'});el.hidden=false})();
+</script>
 </body>
 </html>

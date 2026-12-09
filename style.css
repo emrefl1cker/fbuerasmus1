@@ -241,3 +241,6 @@ nav .nav-list { margin: 0; }
 /* Haber kartı: Instagram bağlantısı */
 .n-link { display: inline-block; margin-top: 12px; font-size: 13px; font-weight: 700; color: var(--fbu-blue); text-decoration: none; }
 .n-link:hover { text-decoration: underline; }
+
+/* Veri sayfalarında "Son güncelleme" satırı */
+.data-updated { display: inline-block; margin: 0 0 18px; padding: 6px 12px; border-radius: 999px; background: #e8f3ec; color: #1b6a3b; font-size: 13px; font-weight: 700; }

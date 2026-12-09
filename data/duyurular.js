@@ -1,37 +1,19 @@
 /* Haberler yalnızca bu dosyada saklanır; ilanlar data/ilanlar.js içindedir.
    Alanlar: date (YYYY-AA), place/place_en, title/title_en, desc/desc_en, image, link (isteğe bağlı Instagram gönderisi). İngilizce sayfada yalnızca title_en dolu olanlar görünür. */
 window.FBU_NEWS = [
-  {
-    "date": "2026-08",
-    "place": "FBU Kampüs",
-    "place_en": "FBU Campus",
-    "title": "TEST-2",
-    "title_en": "TEST-2",
-    "desc": "TEST-2",
-    "desc_en": "TEST-2",
-    "image": "assets/img/news/2026-08-test-2.jpg",
-    "link": "https://www.instagram.com/p/DejYGs6qSP3/"
-  },
-  {
-    "date": "2026-09",
-    "place": "FBU",
-    "place_en": "FBU",
-    "title": "TEST-1",
-    "title_en": "TEST-1",
-    "desc": "TEST-1",
-    "desc_en": "TEST-1",
-    "image": "assets/img/news/2026-09-test-1.jpg",
-    "link": "https://www.instagram.com/p/DgKtDrpiLrX/"
-  },
-  {
-    "date": "2026-07",
-    "place": "FBU Konferans Salonu",
-    "place_en": "FBU Conference Hall",
-    "title": "TEST-3",
-    "title_en": "TEST-3",
-    "desc": "TEST-3",
-    "desc_en": "TEST-3",
-    "image": "assets/img/news/2026-07-test-3.jpg",
-    "link": "https://www.instagram.com/p/DeZG2wNq5KE/"
-  }
+    { date: '2026-08', place: 'FBU Kampüs', place_en: 'FBU Campus', title: 'University of Minho Heyetini Ağırladık',
+      title_en: 'We Hosted a Delegation from the University of Minho',
+      desc_en: 'Following our meetings with the delegation from the University of Minho in Portugal, we signed our new bilateral agreement.',
+      desc: 'Portekiz University of Minho heyeti ile gerçekleştirdiğimiz görüşmeler sonucunda yeni ikili anlaşmamızı imzaladık.',
+      image: 'https://images.unsplash.com/photo-1577415124269-311110d96e82?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
+    { date: '2026-09', place: 'Glasgow, UK', title: "EAIE 2026 Konferansı'nda Yerimizi Alıyoruz",
+      title_en: 'We Are Attending the EAIE 2026 Conference',
+      desc_en: 'We are meeting our partner institutions at the conference organised by the European Association for International Education (EAIE).',
+      desc: 'Uluslararası Eğitim Avrupa Birliği (EAIE) tarafından düzenlenen konferansta partner kurumlarımızla buluşuyoruz.',
+      image: 'https://images.unsplash.com/photo-1540317580384-e5d43616b9aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
+    { date: '2026-07', place: 'FBU Konferans Salonu', place_en: 'FBU Conference Hall', title: 'Giden Öğrenci Oryantasyon Programı',
+      title_en: 'Outgoing Student Orientation Programme',
+      desc_en: 'We met our students who will be going to different European countries at an orientation and information session.',
+      desc: "Avrupa'nın farklı ülkelerine gidecek olan öğrencilerimizle oryantasyon ve bilgilendirme toplantısında bir araya geldik.",
+      image: 'https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' }
 ];

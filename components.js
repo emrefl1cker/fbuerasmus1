@@ -39,6 +39,7 @@
         'personel-dersverme.html',
         'personel-egitimalma.html',
         'sss.html',
+        'bip.html',
     ];
 
     /* ---------- MENÜ ---------- */
@@ -57,7 +58,8 @@
             { tr: 'Öğrenci Öğrenim', en: 'Student Mobility for Studies', href: 'ogrenci-ogrenim.html' },
             { tr: 'Öğrenci Staj', en: 'Student Mobility for Traineeships', href: 'ogrenci-staj.html' },
             { tr: 'Personel Ders Verme', en: 'Staff Mobility for Teaching', href: 'personel-dersverme.html' },
-            { tr: 'Personel Eğitim Alma', en: 'Staff Mobility for Training', href: 'personel-egitimalma.html' }
+            { tr: 'Personel Eğitim Alma', en: 'Staff Mobility for Training', href: 'personel-egitimalma.html' },
+            { tr: 'Karma Yoğun Programlar (BIP)', en: 'Blended Intensive Programmes (BIP)', href: 'bip.html' }
         ]},
         { tr: 'Gelen Yönlü Hareketlilik', en: 'Incoming Mobility', children: [
             { tr: 'Gelen Öğrenci', en: 'Incoming Students', href: 'gelen-ogrenci.html' },

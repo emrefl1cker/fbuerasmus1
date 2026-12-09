@@ -125,3 +125,26 @@
 .guide-actions .fbu-btn{text-decoration:none;display:inline-flex;align-items:center;min-height:42px;padding:8px 15px;border-radius:7px}.guide-btn-secondary{background:#eaf1f8!important;color:#123b67!important}
 .guide-quick{max-width:1200px;margin:24px auto -20px;padding:0 20px}.guide-quick__inner{display:flex;gap:15px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#eff5fb;border:1px solid #d8e6f2;padding:17px 22px;border-radius:10px}.guide-quick__inner strong{color:#103b72}.guide-quick__inner p{font-size:13px;color:#4e6982;margin:3px 0 0}.guide-quick__inner a{font-size:13px;font-weight:800;color:#114d86;white-space:normal}
 @media(max-width:650px){.guide-table{font-size:12px}.guide-table th,.guide-table td{padding:9px 7px}.guide-table td:last-child{white-space:normal}.guide-quick{margin-bottom:0}}
+
+/* PROGRAM SEÇİCİ (Öğrenci Öğrenim: KA131 / KA171 / Global Değişim) */
+.prog-switch { max-width: 1200px; width: calc(100% - 28px); margin: 16px auto 4px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; box-sizing: border-box; }
+.prog-switch button { font: inherit; text-align: left; cursor: pointer; background: #fff; border: 2px solid #d5e0ec; border-radius: 12px; padding: 14px 18px; color: #123c69; display: flex; flex-direction: column; gap: 3px; transition: border-color .15s, background .15s; }
+.prog-switch button strong { font-size: 15px; }
+.prog-switch button span { font-size: 12px; color: #5d7487; }
+.prog-switch button:hover:not(.active) { border-color: var(--fbu-blue); }
+.prog-switch button.active { background: var(--fbu-blue); border-color: var(--fbu-blue); color: #fff; }
+.prog-switch button.active span { color: rgba(255, 255, 255, 0.88); }
+.tab-btn[hidden] { display: none !important; }
+@media (max-width: 700px) { .prog-switch { grid-template-columns: 1fr; } }
+
+/* FORM KARTLARI */
+.forms-root { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 18px 0 24px; }
+.form-card { border: 1px solid #dce6f1; border-radius: 12px; padding: 18px 20px; background: #f8fafc; display: flex; flex-direction: column; }
+.form-card__meta { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 12px; color: #5d7487; margin-bottom: 8px; }
+.form-card__meta code { background: #e6eef7; color: #123c69; border-radius: 6px; padding: 2px 8px; font-weight: 700; }
+.form-card h3 { margin: 0 0 8px; font-size: 16px; color: var(--fbu-blue); line-height: 1.4; }
+.form-card p { margin: 0 0 14px; font-size: 13.5px; color: #4f6275; line-height: 1.6; flex: 1; }
+.form-btn { align-self: flex-start; display: inline-block; padding: 10px 16px; border-radius: 8px; font-size: 13px; font-weight: 700; text-decoration: none; background: var(--fbu-blue); color: #fff; }
+.form-btn:hover { background: #0c3566; }
+.form-btn--soon { background: #e8eef5; color: #64788b; cursor: default; }
+@media (max-width: 700px) { .forms-root { grid-template-columns: 1fr; } }

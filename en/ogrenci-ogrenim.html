@@ -17,27 +17,29 @@
 <script data-part="header" src="../components.js"></script>
 <!-- SAYFA BAŞLIĞI -->
 <div class="page-header">
-<h1>Erasmus+ Student Mobility for Studies</h1>
+<h1>Student Mobility for Studies</h1>
 </div><div class="guide-quick"><div class="guide-quick__inner"><div><strong>Calls and results in one place</strong><p>Application dates, funded places and examination/assessment documents are posted on each call page.</p></div><a href="duyurular-haberler.html">Browse calls and results ↗</a></div></div>
+<div class="prog-switch" role="group" aria-label="Choose a programme"><button type="button" data-prog="ka131" aria-pressed="true" class="active" onclick="openProgram('ka131')"><strong>Erasmus+ KA131</strong><span>Europe · Programme countries</span></button><button type="button" data-prog="ka171" aria-pressed="false" class="" onclick="openProgram('ka171')"><strong>Erasmus+ KA171</strong><span>Outside Europe · Partner institutions</span></button><button type="button" data-prog="global" aria-pressed="false" class="" onclick="openProgram('global')"><strong>Global Exchange</strong><span>Non-Erasmus+ · Bilateral agreements</span></button></div>
 <!-- SEKMELİ (TAB) İÇERİK MİMARİSİ -->
 <div class="layout-wrapper">
 <!-- Sol Menü -->
 <div class="sidebar-menu">
-<button class="tab-btn active" onclick="openTab(event, 'sartlar')">
+<button class="tab-btn active" data-prog="ka131" onclick="openTab(event, 'sartlar')">
 <span class="icon">📋</span> Eligibility Requirements
             </button>
-<button class="tab-btn" onclick="openTab(event, 'basvuru')"><span class="icon">📝</span> Applications and Documents</button><button class="tab-btn" onclick="openTab(event, 'kriterler')">
+<button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'basvuru')"><span class="icon">📝</span> Applications and Documents</button><button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'kriterler')">
 <span class="icon">📊</span> Selection Criteria and Scoring
             </button>
-<button class="tab-btn" onclick="openTab(event, 'hibe')">
+<button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'hibe')">
 <span class="icon">💶</span> Grants and Travel Support
             </button>
-<button class="tab-btn" onclick="openTab(event, 'surec')">
+<button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'surec')">
 <span class="icon">🗺️</span> Mobility Process (Step-by-Step Guide)
             </button>
-<button class="tab-btn" onclick="openTab(event, 'kurumlar')">
+<button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'kurumlar')">
 <span class="icon">🏛️</span> Partner Institutions
             </button>
+<button class="tab-btn" data-prog="ka171" hidden onclick="openTab(event, 'ka171-nedir')"><span class="icon">🌍</span> KA171: Overview and Eligibility</button><button class="tab-btn" data-prog="ka171" hidden onclick="openTab(event, 'ka171-basvuru')"><span class="icon">📝</span> KA171: Application and Selection</button><button class="tab-btn" data-prog="ka171" hidden onclick="openTab(event, 'ka171-hibe')"><span class="icon">💶</span> KA171: Grants and Travel Support</button><button class="tab-btn" data-prog="ka171" hidden onclick="openTab(event, 'ka171-surec')"><span class="icon">🗺️</span> KA171: Mobility Process</button><button class="tab-btn" data-prog="global" hidden onclick="openTab(event, 'global-nedir')"><span class="icon">🌐</span> Global: Overview</button><button class="tab-btn" data-prog="global" hidden onclick="openTab(event, 'global-sartlar')"><span class="icon">📋</span> Global: Eligibility</button><button class="tab-btn" data-prog="global" hidden onclick="openTab(event, 'global-secim')"><span class="icon">📊</span> Global: Application and Selection</button><button class="tab-btn" data-prog="global" hidden onclick="openTab(event, 'global-surec')"><span class="icon">🧭</span> Global: Process and Responsibilities</button><button class="tab-btn" data-prog="all" hidden onclick="openTab(event, 'formlar')"><span class="icon">📄</span> Forms and Petitions</button>
 </div>
 <!-- Sağ İçerik Alanı -->
 <div class="content-area">
@@ -154,6 +156,173 @@
 <a class="fbu-btn" href="aktsnotdonusum.html" style="background-color: var(--fbu-yellow); color: var(--fbu-blue);">ECTS Grade Conversion Tables ➔</a>
 </div>
 </div>
+
+<div class="tab-pane" id="ka171-nedir">
+<h2>Erasmus+ KA171: Study Mobility with Non-Programme Countries</h2>
+<p>KA171 (International Credit Mobility) lets students complete <strong>2 to 12 months</strong> of their studies at higher education institutions in third countries not associated with the Erasmus+ Programme, with which our university has an <strong>inter-institutional agreement</strong>. Besides supporting academic development, it aims to strengthen foreign-language skills and intercultural competence.</p>
+<div class="guide-version"><strong>Validity: 2025 KA171 study mobility, 1st call</strong><span>This page is based on the call text. In this call, for example, applications were open only to <strong>Economics and Finance</strong> students under the bilateral agreement with <strong>Myongji University</strong>. The institution, department, places and grant can change with each call; <strong>the official call text prevails.</strong></span></div>
+<h3>How it differs from KA131</h3>
+<table class="guide-table"><thead><tr><th>Topic</th><th>KA131</th><th>KA171</th></tr></thead><tbody>
+<tr><td>Countries</td><td>Erasmus+ programme countries (Europe)</td><td>Non-programme third countries</td></tr>
+<tr><td>Institutions</td><td>Partner universities in Europe</td><td>Institutions with a bilateral agreement; defined for each call</td></tr>
+<tr><td>Duration</td><td>One or two semesters</td><td>2–12 months</td></tr>
+</tbody></table>
+<h3>Eligibility</h3>
+<ul>
+<li>Be a full-time student and have completed at least <strong>one semester</strong>.</li>
+<li>Current GPA of at least <strong>2.20/4.00</strong>.</li>
+<li>If courses are taught in a language other than English, know that language at the minimum level set by the host institution and document it.</li>
+<li>Double-major students may apply for <strong>one</strong> of their two majors in a given application period.</li>
+<li>Students in English/Turkish language preparation and scientific preparation programmes cannot apply.</li>
+<li>Students with frozen enrolment cannot go on mobility during that period, but may apply during it.</li>
+</ul>
+<div class="guide-hint">Being placed at a preferred university does not guarantee an acceptance letter; the host institution may refuse. A place won for one academic year cannot be carried over to another.</div>
+</div>
+<div class="tab-pane" id="ka171-basvuru">
+<h2>KA171: Application and Selection</h2>
+<h3>How to apply</h3>
+<ul>
+<li>Applications are taken through <strong>TurnaPortal</strong> (turnaportal.ua.gov.tr) with e-Devlet authentication.</li>
+<li>Upload a <strong>verifiable transcript with a QR code</strong> (available from OIS or e-Devlet). All documents uploaded must be <strong>PDFs</strong>.</li>
+<li>Check your preferred institution's own website for its nomination deadline, course offer and required documents (language certificate, etc.); conditions may change and it is the applicant's responsibility to follow them.</li>
+</ul>
+<h3>Order of the process</h3>
+<p>Dates are announced in each call. General order: application period → announcement of students who may sit the language exam → Erasmus+ foreign language exam → preliminary results → objection period → final results.</p>
+<h3>Selection and scoring</h3>
+<p><strong>50% of the score is academic achievement (GPA)</strong> and <strong>50% is language level</strong> (at least B1).</p>
+<table class="guide-table"><thead><tr><th>Bonus points / deductions</th><th>Points</th></tr></thead><tbody>
+<tr><td>Children of martyrs and veterans</td><td>+15</td></tr>
+<tr><td>Students with disabilities (with a Disability Health Board report)</td><td>+10</td></tr>
+<tr><td>Students under a protection, care or shelter decision under Law No. 2828 or Child Protection Law No. 5395</td><td>+10</td></tr>
+<tr><td>Students who, or whose first-degree relatives, receive AFAD disaster-victim aid</td><td>+10</td></tr>
+<tr><td>Previous participation in the same project type (funded or not)</td><td>−10</td></tr>
+<tr><td>Mobility in the country of citizenship</td><td>−10</td></tr>
+<tr><td>Selected but not participating without giving notice of withdrawal in time</td><td>−10</td></tr>
+<tr><td>Applying for two mobility types at the same time (applied to the preferred type)</td><td>−10</td></tr>
+<tr><td>Selected students missing related meetings/trainings without an excuse (on re-application)</td><td>−5</td></tr>
+<tr><td>Declaring to sit the language exam but not attending without an excuse (on re-application)</td><td>−5</td></tr>
+</tbody></table>
+<div class="guide-hint">Bonus points apply once for each study level and each project type (KA131-KA171) and are no longer applied in later applications if you take part in a mobility. Scoring may change with each call.</div>
+</div>
+<div class="tab-pane" id="ka171-hibe">
+<h2>KA171: Grants and Travel Support</h2>
+<div class="guide-version"><strong>Source: 2025 KA171 study mobility, 1st call</strong><span>The amounts belong to this call and <strong>may change with each call.</strong> The call states <strong>1</strong> funded place.</span></div>
+<h3>Monthly grant</h3>
+<table class="guide-table"><thead><tr><th>Destination</th><th>Monthly grant</th></tr></thead><tbody>
+<tr><td>Third countries not associated with the Programme in Regions 1–3 and 5–12</td><td>€700</td></tr>
+</tbody></table>
+<ul>
+<li>The grant is provided for a maximum of <strong>5 months</strong> and is calculated from the dates in the acceptance letter of the host institution.</li>
+<li>The grant is a contribution and is not intended to cover all costs.</li>
+</ul>
+<h3>Travel support (round-trip total)</h3>
+<table class="guide-table"><thead><tr><th>Distance band</th><th>Standard</th><th>Green travel</th></tr></thead><tbody>
+<tr><td>10–99 km</td><td>€28</td><td>€56</td></tr><tr><td>100–499 km</td><td>€211</td><td>€285</td></tr><tr><td>500–1,999 km</td><td>€309</td><td>€417</td></tr><tr><td>2,000–2,999 km</td><td>€395</td><td>€535</td></tr><tr><td>3,000–3,999 km</td><td>€580</td><td>€785</td></tr><tr><td>4,000–7,999 km</td><td>€1,188</td><td>€1,188</td></tr><tr><td>8,000 km or more</td><td>€1,735</td><td>€1,735</td></tr>
+</tbody></table>
+<p>The distance between the sending institution (Istanbul) and the host institution is measured with the European Commission's <a href="https://erasmus-plus.ec.europa.eu/resources-and-tools/distance-calculator" target="_blank" rel="noopener noreferrer">distance calculator</a>. The amount is the round-trip total and is not doubled; connecting flights do not change the distance.</p>
+<h3>Additional support</h3>
+<ul>
+<li><strong>Top-up grant:</strong> Participants with fewer opportunities may receive an additional <strong>€250 per month</strong> for 2–12 month student mobility, provided they request and document it. Eligible situations include those under Law No. 2828 or 5395, those receiving orphan/death pensions, relatives of martyrs and veterans, persons with disabilities and recipients of AFAD disaster-victim aid. Student loan and dormitory agency scholarships and merit-based aid do not count as financial aid.</li>
+<li><strong>Inclusion support:</strong> Requested separately for participants with special needs. Details: <a href="icerme-destegi.html">Inclusion Support</a>.</li>
+</ul>
+</div>
+<div class="tab-pane" id="ka171-surec">
+<h2>KA171: Mobility Process</h2>
+<p>The dates, institution and documents of each call are in the call text. General flow:</p>
+<ol class="guide-steps">
+<li><strong>Read the call.</strong> Check which institutions and departments are open, the places and the calendar (<a href="duyurular-haberler.html">Announcements</a>).</li>
+<li><strong>Apply through TurnaPortal</strong> and upload the required documents as PDFs.</li>
+<li><strong>Language exam and assessment.</strong> Follow the preliminary results; do not miss the objection period given in the call.</li>
+<li><strong>Nomination to the host institution.</strong> Placed students are nominated to the host institution; the acceptance decision belongs to the host. Follow its application date and documents.</li>
+<li><strong>Acceptance letter and grant.</strong> The grant is calculated from the dates in the acceptance letter.</li>
+<li><strong>Mobility and course recognition.</strong> For course recognition and extension procedures, see the <a href="#formlar" onclick="activateGuideTab('formlar',true);return false;">Forms and Petitions</a> tab.</li>
+</ol>
+<div class="guide-hint">For questions not covered in the call text, write to erasmus@fbu.edu.tr.</div>
+</div>
+<div class="tab-pane" id="global-nedir">
+<h2>Global Exchange Programme</h2>
+<p>The Global Exchange Programme is a student exchange programme, outside Erasmus+, carried out under the <strong>bilateral agreements (MoUs)</strong> that Fenerbahçe University has signed with institutions in different countries around the world. It is regulated by the university's <strong>Directive on Global Exchange Programmes (YÖN.REK.07)</strong>. Erasmus+ grant amounts do not apply to this programme.</p>
+<div class="guide-version"><strong>Source: Directive on Global Exchange Programmes (YÖN.REK.07, Rev. 02)</strong><span>Places, application dates and conditions are <strong>announced at the beginning of each academic year</strong>. The current version of the directive and the announcement text prevail.</span></div>
+<h3>Who does what?</h3>
+<ul>
+<li><strong>The international relations unit:</strong> promotes the programme, receives applications, carries out the preliminary evaluation and handles correspondence with partner institutions.</li>
+<li><strong>Exchange Programmes Selection Committee:</strong> conducts the interviews and makes the placements (<a href="degisim-komisyonu.html">Committee</a>).</li>
+<li><strong>Global Exchange Programmes Coordinator:</strong> the head of the department/programme for associate and bachelor's programmes, and the head of the department (anabilim dalı) for graduate programmes. They advise on university and course selection, sign your documents and carry out course transfer/recognition on your return.</li>
+</ul>
+<h3>Duration</h3>
+<ul>
+<li>Bachelor's, thesis master's and doctoral students may benefit from the programme for a total of at most <strong>two semesters</strong>; associate and non-thesis master's students for at most <strong>one semester</strong>.</li>
+<li>Unless the host institution requires otherwise, applications are taken for <strong>one semester</strong>.</li>
+</ul>
+<div class="guide-hint">The directive contains no Erasmus+-style grant provision. If any support is provided, it is stated in the application announcement.</div>
+</div>
+<div class="tab-pane" id="global-sartlar">
+<h2>Global Exchange: Eligibility</h2>
+<ul>
+<li>Have attended the programme of enrolment for <strong>at least one semester</strong> (associate, bachelor's or graduate).</li>
+<li>For associate and bachelor's students, have <strong>at least 24 ECTS</strong> of workload left that counts towards graduation.</li>
+<li>Cumulative GPA of at least <strong>2.20/4.00</strong> (associate/bachelor's) or <strong>2.70/4.00</strong> (graduate).</li>
+<li>For graduate students, obtain a <strong>letter of approval</strong> from the academic/thesis supervisor.</li>
+<li>Have no disciplinary offence.</li>
+<li>Meet any additional conditions of the programme applied to.</li>
+</ul>
+<h3>Who cannot apply</h3>
+<ul>
+<li>Foreign language preparation, scientific preparation and TÖMER students, and special students.</li>
+<li>Students with frozen enrolment who have not registered for courses.</li>
+<li>Applications cannot be made through a minor programme; double-major students may apply.</li>
+</ul>
+<div class="guide-hint">Applications outside the dates in the announcement are not considered. It is the student's responsibility to follow application information and announcements.</div>
+</div>
+<div class="tab-pane" id="global-secim">
+<h2>Global Exchange: Application and Selection</h2>
+<ol class="guide-steps">
+<li><strong>Announcement and application.</strong> Places, dates and conditions are announced at the start of the year. Required documents are submitted within the announced period.</li>
+<li><strong>Preliminary evaluation.</strong> Submit the foreign language exam result required in the announcement; the preliminary evaluation is carried out by the international relations unit.</li>
+<li><strong>Interview.</strong> The Exchange Programmes Selection Committee conducts an interview scored out of 100. Language proficiency, ability to represent the university, reasons for participating and the expected academic/professional contribution are assessed. <strong>69 points or below is not successful.</strong></li>
+<li><strong>Placement score.</strong> The average of the GPA and the interview result is taken. <strong>5 points</strong> are deducted for students who have previously taken part in a global exchange or Erasmus+ programme at the university.</li>
+<li><strong>Placement.</strong> The committee places students according to scores, preferences and places; results are announced on the university website.</li>
+<li><strong>Objection.</strong> A re-evaluation can be requested by petition within <strong>three working days</strong> of the announcement of the results.</li>
+<li><strong>Acceptance.</strong> Meet the host institution's minimum requirements before its nomination date. The acceptance decision belongs to the host institution; the final status is confirmed by the relevant board's decision.</li>
+</ol>
+<div class="guide-hint">Students who cannot attend the interview may be given a make-up opportunity for reasons such as a health report (with an official document within three working days) or an assignment to represent the university; a second make-up is not given without an excuse.</div>
+</div>
+<div class="tab-pane" id="global-surec">
+<h2>Global Exchange: Process and Responsibilities</h2>
+<h3>Courses and recognition</h3>
+<ul>
+<li>The courses you will take at the host institution are determined before the exchange with the <strong>Course Transfer and Recognition Form</strong>. It is signed by your academic/thesis supervisor and the Global Exchange Programmes Coordinator and approved by the relevant board's decision.</li>
+<li>You must take courses worth <strong>at least 30 ECTS</strong> per semester. Any delay in graduation caused by an ECTS shortfall is the student's responsibility.</li>
+<li>If the course programme changes at the host institution, it is the student's responsibility to prepare and obtain approval for a new form.</li>
+<li>On return, recognition is done without an application from the student, based on the approved courses in the form and the host institution's official transcript. Failed courses and courses not approved in the form are not recognised. Submitting the transcript on time is the student's responsibility.</li>
+</ul>
+<h3>Enrolment, tuition and duration</h3>
+<ul>
+<li>You must pay the tuition for the academic year of the exchange to Fenerbahçe University within the payment period and renew your registration.</li>
+<li>Time spent at the host institution counts towards the maximum study period; you are considered on leave during that time.</li>
+<li>Scholarships from the university are assessed under the duration and attendance conditions of the scholarship.</li>
+</ul>
+<h3>Student responsibilities</h3>
+<ul>
+<li>Prepare the application documents required by the host institution and submit them in full before its deadline.</li>
+<li>Follow up passport/visa, travel and health insurance, and financial guarantee documents.</li>
+<li>Attend the information meeting (5 points are deducted in the next application for unexcused absence).</li>
+<li>Sign the <strong>undertaking</strong> that graduation may be delayed; without it you cannot take part.</li>
+<li>Comply with the host institution's rules; a disciplinary penalty received there is entered in your file at the university.</li>
+<li>If you withdraw, notify your decision in writing (before the add/drop period begins).</li>
+</ul>
+<h3>Extension and cancellation</h3>
+<ul>
+<li>An extension request is assessed on the conditions that the host institution accepts it, that it does not prevent another student's place, and that it is appropriate for the student's academic development.</li>
+<li>Participation may be cancelled if a suspension penalty is received, if requested documents and questions are not answered on time, or if untrue allegations harming the university's corporate identity are made.</li>
+</ul>
+</div>
+<div class="tab-pane" id="formlar">
+<h2>Forms and Petitions</h2>
+<p>These are the forms used for course recognition and extension in Erasmus+ study mobility. Download and complete them, then submit them to the relevant unit.</p>
+<div id="formsRoot" class="forms-root"></div>
+<div class="guide-hint">Form versions may be updated; always use the current version on this page. The "Course Transfer and Recognition Form" required for Global Exchange is sent with the relevant announcement.</div>
+</div>
 </div>
 </div>
 <script data-part="footer" src="../components.js"></script>
@@ -161,14 +330,36 @@
 <script src="../script.js"></script>
 <!-- TAB DEĞİŞTİRME MANTIĞI -->
 <script>
-function activateGuideTab(tabId, updateHash){
-  const pane=document.getElementById(tabId);if(!pane||!pane.classList.contains('tab-pane'))return;
-  document.querySelectorAll('.tab-pane').forEach(e=>e.classList.toggle('active',e===pane));
-  document.querySelectorAll('.sidebar-menu .tab-btn').forEach(b=>{const on=(b.getAttribute('onclick')||'').includes("'"+tabId+"'");b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
-  if(updateHash){try{history.replaceState(null,'','#'+tabId)}catch(_){location.hash=tabId}}
+var currentProg='ka131';
+function tabBtns(){return Array.prototype.slice.call(document.querySelectorAll('.sidebar-menu .tab-btn'))}
+function btnFor(id){return tabBtns().filter(function(b){return (b.getAttribute('onclick')||'').indexOf("'"+id+"'")>-1})[0]}
+function firstTabOf(p){var b=tabBtns().filter(function(x){return x.dataset.prog===p})[0];return b?(b.getAttribute('onclick').match(/'([^']+)'/)||[])[1]:null}
+function setProgram(p){
+  currentProg=p;
+  document.querySelectorAll('.prog-switch button').forEach(function(b){var on=b.dataset.prog===p;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
+  tabBtns().forEach(function(b){b.hidden=!(b.dataset.prog===p||b.dataset.prog==='all')});
+}
+function activateGuideTab(tabId,updateHash){
+  var pane=document.getElementById(tabId);if(!pane||!pane.classList.contains('tab-pane'))return;
+  var btn=btnFor(tabId);
+  if(btn&&btn.dataset.prog&&btn.dataset.prog!=='all'&&btn.dataset.prog!==currentProg)setProgram(btn.dataset.prog);
+  document.querySelectorAll('.tab-pane').forEach(function(p){p.classList.remove('active')});
+  tabBtns().forEach(function(b){b.classList.remove('active');b.setAttribute('aria-pressed','false')});
+  pane.classList.add('active');
+  if(btn){btn.classList.add('active');btn.setAttribute('aria-pressed','true')}
+  if(updateHash&&history.replaceState)history.replaceState(null,'','#'+encodeURIComponent(tabId));
 }
 function openTab(evt,tabId){activateGuideTab(tabId,true)}
-document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.sidebar-menu .tab-btn').forEach(b=>b.setAttribute('aria-pressed',String(b.classList.contains('active'))));let tab=decodeURIComponent((location.hash||'').slice(1));if(tab)activateGuideTab(tab,false)});
+function openProgram(p){setProgram(p);var t=firstTabOf(p);if(t)activateGuideTab(t,true)}
+document.addEventListener('DOMContentLoaded',function(){
+  setProgram('ka131');
+  var tab=decodeURIComponent((location.hash||'').slice(1));
+  if(tab)activateGuideTab(tab,false);
+  else{var a=document.querySelector('.sidebar-menu .tab-btn.active');if(a)a.setAttribute('aria-pressed','true')}
+});
+window.addEventListener('hashchange',function(){var t=decodeURIComponent((location.hash||'').slice(1));if(t)activateGuideTab(t,false)});
 </script>
+<script src="../data/forms.js"></script>
+<script src="../forms.js"></script>
 </body>
 </html>

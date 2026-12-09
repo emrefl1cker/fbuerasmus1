@@ -19,6 +19,13 @@ window.FBU_SSS = [
                 }
             },
             {
+                q: { tr: "KA131, KA171 ve Global Değişim arasındaki fark nedir?", en: "What is the difference between KA131, KA171 and Global Exchange?" },
+                a: {
+                    tr: "<p><strong>KA131</strong>, Erasmus+ program ülkelerindeki (Avrupa) anlaşmalı üniversitelerle yapılan hareketliliktir. <strong>KA171</strong>, program dışı üçüncü ülkelerdeki ikili anlaşmalı kurumlarla 2–12 aylık Erasmus+ hareketliliğidir. <strong>Global Değişim</strong> ise Erasmus+ dışında, üniversitenin ikili anlaşmalarla yürüttüğü ve kendi yönergesiyle düzenlenen programdır.</p><p><a href=\"ogrenci-ogrenim.html\">Öğrenci Öğrenim sayfasında</a> üç program arasında geçiş yapabilirsiniz.</p>",
+                    en: "<p><strong>KA131</strong> is mobility with partner universities in Erasmus+ programme countries (Europe). <strong>KA171</strong> is 2–12 month Erasmus+ mobility with bilateral partner institutions in non-programme third countries. <strong>Global Exchange</strong> is outside Erasmus+: a programme run through the university's bilateral agreements and regulated by its own directive.</p><p>You can switch between the three programmes on the <a href=\"ogrenci-ogrenim.html\">Study Mobility page</a>.</p>"
+                }
+            },
+            {
                 q: { tr: "Başvuru nereden ve nasıl yapılır?", en: "Where and how do I apply?" },
                 a: {
                     tr: "<p>Başvurular <strong>TurnaPortal</strong> (turnaportal.ua.gov.tr) üzerinden, e-Devlet kimlik doğrulamasıyla yapılır. Başvuru tarihleri, sınav takvimi ve belge şartları ilgili çağrının ilan sayfasında yayımlanır.</p><p><a href=\"ogrenci-ogrenim.html#basvuru\">Adım adım başvuru rehberi</a> · <a href=\"duyurular-haberler.html\">Güncel ilanlar</a></p>",
@@ -132,6 +139,26 @@ window.FBU_SSS = [
                 a: {
                     tr: "<p>Notlar, karşı kurumun transkriptindeki not sistemi 4'lük sisteme çevrildikten sonra FBU harf notu eş değerlik tablosuna göre uyarlanır.</p><p><a href=\"aktsnotdonusum.html\">AKTS Not Dönüşüm Tablosu</a></p>",
                     en: "<p>Once the grade system on the host institution's transcript is expressed on a 4-point scale, grades are converted using the FBU letter grade equivalency table.</p><p><a href=\"aktsnotdonusum.html\">ECTS Grade Conversion Table</a></p>"
+                }
+            }
+        ]
+    },
+    {
+        id: "bip",
+        title: { tr: "Karma Yoğun Programlar (BIP)", en: "Blended Intensive Programmes (BIP)" },
+        items: [
+            {
+                q: { tr: "BIP nedir, klasik Erasmus+ hareketliliğinden farkı nedir?", en: "What is a BIP and how does it differ from classic Erasmus+ mobility?" },
+                a: {
+                    tr: "<p>BIP, en az üç program ülkesinden üç yükseköğretim kurumunun birlikte yürüttüğü kısa süreli bir programdır: <strong>5–30 gün fiziksel</strong> hareketlilik ve <strong>zorunlu çevrim içi</strong> bölüm, öğrenciler için toplamda en az 3 AKTS.</p><p><a href=\"bip.html\">BIP rehberi</a></p>",
+                    en: "<p>A BIP is a short programme delivered jointly by at least three higher education institutions from three programme countries: a <strong>5–30 day physical</strong> mobility plus a <strong>mandatory online</strong> part, worth at least 3 ECTS for students.</p><p><a href=\"bip.html\">BIP guide</a></p>"
+                }
+            },
+            {
+                q: { tr: "BIP için ne kadar hibe verilir?", en: "How much grant is paid for a BIP?" },
+                a: {
+                    tr: "<p>Program Rehberi'ne göre fiziksel bölüm için günlük hibe verilir (1–14. gün 79 €, 15–30. gün 56 €); çevrim içi bölüm hibe kapsamında değildir. Güncel tutarlar için ilgili BIP ilanına bakın.</p><p><a href=\"bip.html#hibe\">BIP hibe ve destekler</a></p>",
+                    en: "<p>According to the Programme Guide, a daily grant is paid for the physical part (days 1–14: €79, days 15–30: €56); the online part is not funded. See the relevant BIP call for current amounts.</p><p><a href=\"bip.html#hibe\">BIP grants and support</a></p>"
                 }
             }
         ]

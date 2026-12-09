@@ -17,27 +17,29 @@
 <script data-part="header" src="components.js"></script>
 <!-- SAYFA BAŞLIĞI -->
 <div class="page-header">
-<h1>Erasmus+ Öğrenci Öğrenim Hareketliliği</h1>
+<h1>Öğrenci Öğrenim Hareketliliği</h1>
 </div><div class="guide-quick"><div class="guide-quick__inner"><div><strong>Başvuru tarihleri ve sonuçlar tek yerde</strong><p>Her çağrının tarihleri, kontenjanları ve sınav/değerlendirme belgeleri ayrı duyuru sayfasında yayımlanır.</p></div><a href="duyurular-haberler.html">İlanlara ve sonuçlara git ↗</a></div></div>
+<div class="prog-switch" role="group" aria-label="Program seçimi"><button type="button" data-prog="ka131" aria-pressed="true" class="active" onclick="openProgram('ka131')"><strong>Erasmus+ KA131</strong><span>Avrupa · Program ülkeleri</span></button><button type="button" data-prog="ka171" aria-pressed="false" class="" onclick="openProgram('ka171')"><strong>Erasmus+ KA171</strong><span>Avrupa dışı · Anlaşmalı kurumlar</span></button><button type="button" data-prog="global" aria-pressed="false" class="" onclick="openProgram('global')"><strong>Global Değişim</strong><span>Erasmus+ dışı · İkili anlaşmalar</span></button></div>
 <!-- SEKMELİ (TAB) İÇERİK MİMARİSİ -->
 <div class="layout-wrapper">
 <!-- Sol Menü -->
 <div class="sidebar-menu">
-<button class="tab-btn active" onclick="openTab(event, 'sartlar')">
+<button class="tab-btn active" data-prog="ka131" onclick="openTab(event, 'sartlar')">
 <span class="icon">📋</span> Başvuru Şartları
             </button>
-<button class="tab-btn" onclick="openTab(event, 'basvuru')"><span class="icon">📝</span> Başvuru ve Belgeler</button><button class="tab-btn" onclick="openTab(event, 'kriterler')">
+<button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'basvuru')"><span class="icon">📝</span> Başvuru ve Belgeler</button><button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'kriterler')">
 <span class="icon">📊</span> Seçim Kriterleri ve Puanlama
             </button>
-<button class="tab-btn" onclick="openTab(event, 'hibe')">
+<button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'hibe')">
 <span class="icon">💶</span> Hibe ve Seyahat Desteği
             </button>
-<button class="tab-btn" onclick="openTab(event, 'surec')">
+<button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'surec')">
 <span class="icon">🗺️</span> Hareketlilik Süreci (Yol Rehberi)
             </button>
-<button class="tab-btn" onclick="openTab(event, 'kurumlar')">
+<button class="tab-btn" data-prog="ka131" onclick="openTab(event, 'kurumlar')">
 <span class="icon">🏛️</span> Anlaşmalı Kurumlar
             </button>
+<button class="tab-btn" data-prog="ka171" hidden onclick="openTab(event, 'ka171-nedir')"><span class="icon">🌍</span> KA171: Genel Bilgi ve Şartlar</button><button class="tab-btn" data-prog="ka171" hidden onclick="openTab(event, 'ka171-basvuru')"><span class="icon">📝</span> KA171: Başvuru ve Seçim</button><button class="tab-btn" data-prog="ka171" hidden onclick="openTab(event, 'ka171-hibe')"><span class="icon">💶</span> KA171: Hibe ve Seyahat Desteği</button><button class="tab-btn" data-prog="ka171" hidden onclick="openTab(event, 'ka171-surec')"><span class="icon">🗺️</span> KA171: Hareketlilik Süreci</button><button class="tab-btn" data-prog="global" hidden onclick="openTab(event, 'global-nedir')"><span class="icon">🌐</span> Global: Genel Bilgi</button><button class="tab-btn" data-prog="global" hidden onclick="openTab(event, 'global-sartlar')"><span class="icon">📋</span> Global: Başvuru Şartları</button><button class="tab-btn" data-prog="global" hidden onclick="openTab(event, 'global-secim')"><span class="icon">📊</span> Global: Başvuru ve Seçim</button><button class="tab-btn" data-prog="global" hidden onclick="openTab(event, 'global-surec')"><span class="icon">🧭</span> Global: Süreç ve Sorumluluklar</button><button class="tab-btn" data-prog="all" hidden onclick="openTab(event, 'formlar')"><span class="icon">📄</span> Formlar ve Dilekçeler</button>
 </div>
 <!-- Sağ İçerik Alanı -->
 <div class="content-area">
@@ -154,6 +156,173 @@
 <a class="fbu-btn" href="aktsnotdonusum.html" style="background-color: var(--fbu-yellow); color: var(--fbu-blue);">AKTS Not Dönüşüm Tabloları ➔</a>
 </div>
 </div>
+
+<div class="tab-pane" id="ka171-nedir">
+<h2>Erasmus+ KA171: Program Dışı Ülkelerle Öğrenim Hareketliliği</h2>
+<p>KA171 (Uluslararası Kredi Hareketliliği), öğrencilerin eğitimlerinin <strong>2 ila 12 ay</strong> arasındaki bir bölümünü, Erasmus+ program ülkeleri dışındaki üçüncü ülkelerde yer alan ve üniversitemizle <strong>ikili anlaşması bulunan</strong> yükseköğretim kurumlarında tamamlamalarını sağlayan uluslararası bir değişim programıdır. Akademik gelişimi desteklemenin yanı sıra yabancı dil becerilerini ve kültürlerarası yetkinlikleri güçlendirmeyi amaçlar.</p>
+<div class="guide-version"><strong>Bilgilerin geçerliliği: 2025 KA171 öğrenim hareketliliği 1. çağrısı</strong><span>Bu sayfa, ilgili çağrı ilanı esas alınarak hazırlanmıştır. Örneğin bu çağrıda başvurular yalnızca <strong>Myongji University</strong> ile yapılan ikili anlaşma kapsamında <strong>Ekonomi ve Finans</strong> bölümü öğrencilerine açılmıştır. Her çağrıda kurum, bölüm, kontenjan ve hibe değişebilir; <strong>çağrının resmî ilanı belirleyicidir.</strong></span></div>
+<h3>KA131'den farkı</h3>
+<table class="guide-table"><thead><tr><th>Konu</th><th>KA131</th><th>KA171</th></tr></thead><tbody>
+<tr><td>Ülkeler</td><td>Erasmus+ program ülkeleri (Avrupa)</td><td>Program dışı üçüncü ülkeler</td></tr>
+<tr><td>Kurumlar</td><td>Anlaşmalı Avrupa üniversiteleri</td><td>İkili anlaşması bulunan kurumlar; her çağrıda belirlenir</td></tr>
+<tr><td>Süre</td><td>Bir veya iki dönem</td><td>2–12 ay</td></tr>
+</tbody></table>
+<h3>Başvuru şartları</h3>
+<ul>
+<li>Tam zamanlı öğrenci olmak ve en az <strong>bir yarıyıl</strong> eğitime devam etmiş olmak.</li>
+<li>Güncel genel not ortalamasının en az <strong>2.20/4.00</strong> olması.</li>
+<li>Dersler İngilizce dışında bir dilde veriliyorsa, ilgili dili karşı kurumun belirlediği asgari düzeyde bilmek ve belgelendirmek.</li>
+<li>Çift anadal öğrencileri bir başvuru döneminde iki anadaldan <strong>biri</strong> için başvurabilir.</li>
+<li>İngilizce/Türkçe dil hazırlık ve bilimsel hazırlık öğrencileri başvuru yapamaz.</li>
+<li>Kayıt donduran öğrenciler, dondurdukları dönemde hareketlilik yapamaz; ancak bu dönemde başvuru yapılabilir.</li>
+</ul>
+<div class="guide-hint">Tercih edilen üniversiteye yerleştirilmek kabul belgesi alacağınızı garanti etmez; karşı kurum hareketliliği reddedebilir. Bir akademik yıl için kazanılan hak başka bir yıla devredilemez.</div>
+</div>
+<div class="tab-pane" id="ka171-basvuru">
+<h2>KA171: Başvuru ve Seçim</h2>
+<h3>Başvuru nasıl yapılır?</h3>
+<ul>
+<li>Başvurular <strong>TurnaPortal</strong> (turnaportal.ua.gov.tr) üzerinden e-Devlet kimlik doğrulamasıyla alınır.</li>
+<li>Başvuru sırasında <strong>QR kodlu, onaylanabilir transkript</strong> yüklenir (OIS veya e-Devlet üzerinden alınabilir). Sisteme yüklenen tüm belgeler <strong>PDF</strong> olmalıdır.</li>
+<li>Son aday gösterme (nominasyon) tarihi, açılacak dersler ve istenen belgeler (dil sertifikası vb.) için tercih ettiğiniz kurumun web sayfasını ayrıca inceleyin; kurumların koşulları değişebilir ve bunu takip etmek adayın sorumluluğundadır.</li>
+</ul>
+<h3>Süreç sırası</h3>
+<p>Tarihler her çağrıda ilan edilir. Genel sıra: başvuru dönemi → dil sınavına girebilecek öğrencilerin duyurusu → Erasmus+ yabancı dil sınavı → ön değerlendirme sonuçları → itiraz süreci → nihai değerlendirme sonuçları.</p>
+<h3>Seçim ve puanlama</h3>
+<p>Puanın <strong>%50'si akademik başarıdan (GNO)</strong>, <strong>%50'si dil seviyesinden</strong> (en az B1) oluşur.</p>
+<table class="guide-table"><thead><tr><th>Ek puan / puan azaltma</th><th>Puan</th></tr></thead><tbody>
+<tr><td>Şehit ve gazi çocukları</td><td>+15</td></tr>
+<tr><td>Engelli öğrenciler (Engellilik Sağlık Kurulu raporu ile)</td><td>+10</td></tr>
+<tr><td>2828 sayılı Kanun veya 5395 sayılı Çocuk Koruma Kanunu kapsamında koruma, bakım veya barınma kararı olanlar</td><td>+10</td></tr>
+<tr><td>Kendisi veya 1. derece yakınları AFAD'dan afetzede yardımı alanlar</td><td>+10</td></tr>
+<tr><td>Aynı proje türünde daha önce yararlanma (hibeli veya hibesiz)</td><td>−10</td></tr>
+<tr><td>Vatandaşı olunan ülkede hareketliliğe katılma</td><td>−10</td></tr>
+<tr><td>Seçildiği halde süresinde feragat bildirmeden hareketliliğe katılmama</td><td>−10</td></tr>
+<tr><td>İki hareketlilik türüne aynı anda başvurma (tercih edilen türe uygulanır)</td><td>−10</td></tr>
+<tr><td>Seçilen öğrencilerin ilgili toplantı/eğitimlere mazeretsiz katılmaması (tekrar başvuruda)</td><td>−5</td></tr>
+<tr><td>Dil sınavına gireceğini beyan edip mazeretsiz girmemek (tekrar başvuruda)</td><td>−5</td></tr>
+</tbody></table>
+<div class="guide-hint">Ek puanlar her eğitim kademesi ve her proje türü (KA131-KA171) için birer defaya mahsustur; hareketliliğe katılırsanız sonraki başvurularda uygulanmaz. Puanlama çağrı ilanına göre değişebilir.</div>
+</div>
+<div class="tab-pane" id="ka171-hibe">
+<h2>KA171: Hibe ve Seyahat Desteği</h2>
+<div class="guide-version"><strong>Kaynak: 2025 KA171 öğrenim hareketliliği 1. çağrısı</strong><span>Tutarlar bu çağrıya aittir; <strong>her çağrıda değişebilir.</strong> Bu çağrıda hibeli kontenjan <strong>1</strong> olarak belirtilmiştir.</span></div>
+<h3>Aylık hibe</h3>
+<table class="guide-table"><thead><tr><th>Gidilecek ülke</th><th>Aylık hibe</th></tr></thead><tbody>
+<tr><td>1–3. ve 5–12. bölgelerde yer alan, programla ilişkili olmayan üçüncü ülkeler</td><td>700 €</td></tr>
+</tbody></table>
+<ul>
+<li>Hibe en fazla <strong>5 ay</strong> için sağlanır ve karşı kurumdan alınacak kabul mektubundaki tarihlere göre hesaplanır.</li>
+<li>Hibe destek niteliğindedir; tüm masrafları karşılamayı amaçlamaz.</li>
+</ul>
+<h3>Seyahat desteği (gidiş-dönüş toplamı)</h3>
+<table class="guide-table"><thead><tr><th>Mesafe bandı</th><th>Standart</th><th>Yeşil seyahat</th></tr></thead><tbody>
+<tr><td>10–99 km</td><td>28 €</td><td>56 €</td></tr><tr><td>100–499 km</td><td>211 €</td><td>285 €</td></tr><tr><td>500–1.999 km</td><td>309 €</td><td>417 €</td></tr><tr><td>2.000–2.999 km</td><td>395 €</td><td>535 €</td></tr><tr><td>3.000–3.999 km</td><td>580 €</td><td>785 €</td></tr><tr><td>4.000–7.999 km</td><td>1.188 €</td><td>1.188 €</td></tr><tr><td>8.000 km ve üzeri</td><td>1.735 €</td><td>1.735 €</td></tr>
+</tbody></table>
+<p>Mesafe, Avrupa Komisyonu'nun <a href="https://erasmus-plus.ec.europa.eu/resources-and-tools/distance-calculator" target="_blank" rel="noopener noreferrer">mesafe hesaplayıcısıyla</a> gönderen kurumun bulunduğu yer (İstanbul) ile ev sahibi kurum arasında ölçülür. Tutar gidiş-dönüş toplamıdır, ikiyle çarpılmaz; aktarmalı seyahat mesafeyi değiştirmez.</p>
+<h3>Ek destekler</h3>
+<ul>
+<li><strong>İlave hibe:</strong> Belgelendirmek ve talep etmek koşuluyla, sınırlı imkânlara sahip katılımcılara 2–12 ay arası öğrenci hareketliliği için <strong>aylık 250 €</strong> ek hibe sağlanabilir. Kapsama giren durumlar arasında 2828 ve 5395 sayılı kanun kapsamındakiler, yetim/ölüm aylığı bağlananlar, şehit/gazi yakınları, engelliler ve AFAD afetzede yardımı alanlar yer alır. Kredi ve Yurtlar Kurumu bursları ve başarı bursu niteliğindeki yardımlar maddi yardım sayılmaz.</li>
+<li><strong>İçerme desteği:</strong> Özel gereksinimi olan katılımcılar için ayrıca talep edilir. Ayrıntılar: <a href="icerme-destegi.html">İçerme Desteği</a>.</li>
+</ul>
+</div>
+<div class="tab-pane" id="ka171-surec">
+<h2>KA171: Hareketlilik Süreci</h2>
+<p>Her çağrının tarihleri, kurumu ve belgeleri ilan metninde yer alır. Genel akış:</p>
+<ol class="guide-steps">
+<li><strong>Çağrıyı inceleyin.</strong> İlanda hangi kurum ve bölümlerin açıldığını, kontenjanı ve takvimi kontrol edin (<a href="duyurular-haberler.html">Duyurular</a>).</li>
+<li><strong>TurnaPortal üzerinden başvurun</strong> ve istenen belgeleri PDF olarak yükleyin.</li>
+<li><strong>Dil sınavı ve değerlendirme.</strong> Ön değerlendirme sonuçlarını takip edin; itirazlar için çağrıdaki süreyi kaçırmayın.</li>
+<li><strong>Karşı kuruma aday gösterilme.</strong> Yerleştirilen öğrenciler karşı kuruma aday gösterilir; kabul kararı karşı kuruma aittir. Kurumun başvuru tarihini ve belgelerini takip edin.</li>
+<li><strong>Kabul mektubu ve hibe.</strong> Hibe, kabul mektubundaki tarihler üzerinden hesaplanır.</li>
+<li><strong>Hareketlilik ve ders saydırma.</strong> Ders saydırma ve uzatma işlemleri için <a href="#formlar" onclick="activateGuideTab('formlar',true);return false;">Formlar ve Dilekçeler</a> sekmesine bakın.</li>
+</ol>
+<div class="guide-hint">Çağrı metninde yer almayan sorularınız için erasmus@fbu.edu.tr adresine yazabilirsiniz.</div>
+</div>
+<div class="tab-pane" id="global-nedir">
+<h2>Global Değişim Programı</h2>
+<p>Global Değişim, Erasmus+ dışında, Fenerbahçe Üniversitesi'nin dünyanın farklı ülkelerindeki kurumlarla imzaladığı <strong>ikili anlaşmalar (MoU)</strong> çerçevesinde yürütülen öğrenci değişim programıdır. Program, üniversitenin <strong>Global Değişim Programları Yönergesi (YÖN.REK.07)</strong> ile düzenlenir. Erasmus+ hibe tutarları bu program için geçerli değildir.</p>
+<div class="guide-version"><strong>Kaynak: Global Değişim Programları Yönergesi (YÖN.REK.07, Rev. 02)</strong><span>Kontenjanlar, başvuru tarihleri ve koşullar <strong>her akademik yılın başında duyurulur</strong>. Yönergenin güncel sürümü ve duyuru metni belirleyicidir.</span></div>
+<h3>Kim ne yapar?</h3>
+<ul>
+<li><strong>Uluslararası ilişkiler birimi:</strong> programı tanıtır, başvuruları alır, ön değerlendirmeyi yapar ve karşı kurumlarla yazışmaları yürütür.</li>
+<li><strong>Değişim Programları Seçim Komisyonu:</strong> mülakatı yapar ve yerleştirmeyi gerçekleştirir (<a href="degisim-komisyonu.html">Komisyon</a>).</li>
+<li><strong>Global Değişim Programları Koordinatörü:</strong> ön lisans/lisans programlarında bölüm veya program başkanı, lisansüstünde ana bilim dalı başkanıdır. Üniversite ve ders seçiminde danışmanlık yapar, belgelerinizi imzalar ve dönüşte ders transfer/intibak işlemlerini yürütür.</li>
+</ul>
+<h3>Süre</h3>
+<ul>
+<li>Lisans, tezli yüksek lisans ve doktora öğrencileri programdan toplamda en fazla <strong>iki yarıyıl</strong>; ön lisans ve tezsiz yüksek lisans öğrencileri en fazla <strong>bir yarıyıl</strong> yararlanabilir.</li>
+<li>Karşı kurum aksini zorunlu kılmadıkça başvuru <strong>bir yarıyıl</strong> için alınır.</li>
+</ul>
+<div class="guide-hint">Yönergede Erasmus+ benzeri bir hibe düzenlemesi yoktur. Bir destek sağlanıyorsa başvuru duyurusunda belirtilir.</div>
+</div>
+<div class="tab-pane" id="global-sartlar">
+<h2>Global Değişim: Başvuru Şartları</h2>
+<ul>
+<li>Ön lisans, lisans veya lisansüstü programda, kayıtlı olduğu programa <strong>en az bir yarıyıl</strong> devam etmiş olmak.</li>
+<li>Ön lisans ve lisans öğrencileri için mezuniyete sayılacak <strong>en az 24 AKTS</strong> değerinde çalışma yükü kalmış olmak.</li>
+<li>Genel not ortalaması: ön lisans/lisans için en az <strong>2.20/4.00</strong>, lisansüstü için en az <strong>2.70/4.00</strong>.</li>
+<li>Lisansüstü öğrenciler için akademik/tez danışmanından programa katılabileceğine dair <strong>onay yazısı</strong> almak.</li>
+<li>Disiplin suçu işlememiş olmak.</li>
+<li>Başvurulacak programın varsa ek koşullarını sağlamak.</li>
+</ul>
+<h3>Başvuramayacak olanlar</h3>
+<ul>
+<li>Yabancı dil hazırlık, bilimsel hazırlık ve TÖMER öğrencileri, özel öğrenciler.</li>
+<li>Kaydını dondurmuş ve ders kaydı yapmamış öğrenciler.</li>
+<li>Yan dal programı üzerinden başvuru yapılamaz; çift anadal öğrencileri başvurabilir.</li>
+</ul>
+<div class="guide-hint">Duyuruda belirtilen tarihler dışında gelen başvurular değerlendirmeye alınmaz. Başvuru bilgilendirmelerini ve duyuruları takip etmek öğrencinin sorumluluğundadır.</div>
+</div>
+<div class="tab-pane" id="global-secim">
+<h2>Global Değişim: Başvuru ve Seçim</h2>
+<ol class="guide-steps">
+<li><strong>Duyuru ve başvuru.</strong> Kontenjan, tarih ve koşullar yıl başında duyurulur. Gerekli belgeler ilan edilen süre içinde teslim edilir.</li>
+<li><strong>Ön değerlendirme.</strong> Duyuruda şart koşulan yabancı dil sınavı belgesi sunulur; ön değerlendirme uluslararası ilişkiler birimi tarafından yapılır.</li>
+<li><strong>Mülakat.</strong> Değişim Programları Seçim Komisyonu 100 puan üzerinden mülakat yapar. Dil yeterliği, üniversiteyi temsil kapasitesi, katılım gerekçesi ve programın sağlayacağı akademik/mesleki katkı değerlendirilir. <strong>69 puan ve altı başarısız sayılır.</strong></li>
+<li><strong>Yerleştirme puanı.</strong> Genel not ortalaması ile mülakat sonucunun ortalaması alınır. Üniversitede daha önce global değişim veya Erasmus+ programına katılmış öğrencilerin puanından <strong>5 puan</strong> düşülür.</li>
+<li><strong>Yerleştirme.</strong> Puanlar, tercihler ve kontenjanlar dikkate alınarak komisyon yerleştirir; sonuçlar üniversitenin internet sitesinde duyurulur.</li>
+<li><strong>İtiraz.</strong> Sonuçların ilanından itibaren en geç <strong>üç iş günü</strong> içinde dilekçeyle yeniden değerlendirme talep edilebilir.</li>
+<li><strong>Kabul.</strong> Karşı kurumun asgari şartlarını, kurumun belirlediği aday gösterme tarihinden önce yerine getirin. Kabul kararı karşı kuruma aittir; nihai durum ilgili birim yönetim kurulu kararıyla kesinleşir.</li>
+</ol>
+<div class="guide-hint">Mülakata katılamayanlara sağlık raporu (üç iş günü içinde resmî belgeyle) veya üniversiteyi temsil görevi gibi gerekçelerle telafi hakkı tanınabilir; mazeretsiz ikinci telafi hakkı verilmez.</div>
+</div>
+<div class="tab-pane" id="global-surec">
+<h2>Global Değişim: Süreç ve Sorumluluklar</h2>
+<h3>Dersler ve intibak</h3>
+<ul>
+<li>Karşı kurumda alacağınız dersler değişim öncesinde <strong>Ders Transfer ve İntibak Formu</strong> ile belirlenir. Form, akademik/tez danışmanınız ve Global Değişim Programları Koordinatörü tarafından imzalanır, birim yönetim kurulu kararıyla onaylanır.</li>
+<li>Yarıyıl başına <strong>en az 30 AKTS</strong> değerinde ders alınmalıdır. AKTS eksikliğinden doğan mezuniyet gecikmesi öğrenciye aittir.</li>
+<li>Karşı kurumda ders programı değişirse yeni bir form hazırlanıp onaylanması öğrencinin sorumluluğundadır.</li>
+<li>Dönüşte intibak, öğrenciden başvuru alınmadan, formdaki onaylı dersler ve karşı kurumun resmî not çizelgesi esas alınarak yapılır. Başarısız veya formda onaylanmamış dersler intibak edilmez. Not çizelgesinin zamanında ibrazı öğrencinin sorumluluğundadır.</li>
+</ul>
+<h3>Kayıt, ücret ve süre</h3>
+<ul>
+<li>Değişimde olacağınız akademik yıla ait öğrenim ücretini, ödeme süresi içinde Fenerbahçe Üniversitesi'ne ödemeniz ve kayıt yenilemeniz gerekir.</li>
+<li>Karşı kurumda geçen süre azami öğrenim süresine dâhildir; bu sürede izinli sayılırsınız.</li>
+<li>Üniversiteden burs alanların bursları, bursun süre ve devam koşulları çerçevesinde değerlendirilir.</li>
+</ul>
+<h3>Öğrencinin sorumlulukları</h3>
+<ul>
+<li>Karşı kurumun istediği başvuru belgelerini hazırlamak; son başvuru tarihinden önce eksiksiz teslim etmek.</li>
+<li>Pasaport/vize, seyahat ve sağlık sigortası ile mali durumu gösteren belgelerin takibi.</li>
+<li>Bilgilendirme toplantısına katılmak (mazeretsiz katılmayanlara sonraki başvuruda 5 puan kesinti).</li>
+<li>Mezuniyetin gecikebileceğine dair <strong>taahhüt belgesini</strong> imzalamak; imzalanmazsa programa katılınamaz.</li>
+<li>Karşı kurumun kurallarına uymak; orada alınan disiplin cezası üniversitedeki dosyaya işlenir.</li>
+<li>Vazgeçilirse kararı yazılı bildirmek (ders ekleme/bırakma dönemi başlamadan önce).</li>
+</ul>
+<h3>Uzatma ve iptal</h3>
+<ul>
+<li>Uzatma talebi; karşı kurumun kabul etmesi, başka bir öğrencinin hakkını engellememesi ve akademik gelişim açısından uygun görülmesi koşuluyla değerlendirilir.</li>
+<li>Uzaklaştırma cezası alınması, istenen belge ve sorulara zamanında yanıt verilmemesi veya üniversitenin kurumsal kimliğine zarar veren gerçeğe aykırı iddialarda bulunulması halinde katılım iptal edilebilir.</li>
+</ul>
+</div>
+<div class="tab-pane" id="formlar">
+<h2>Formlar ve Dilekçeler</h2>
+<p>Erasmus+ öğrenim hareketliliğiyle ilgili ders saydırma ve uzatma işlemlerinde kullanılan formlar aşağıdadır. Formları indirip doldurarak ilgili birime teslim edebilirsiniz.</p>
+<div id="formsRoot" class="forms-root"></div>
+<div class="guide-hint">Form sürümleri güncellenebilir; her zaman bu sayfadaki güncel sürümü kullanın. Global Değişim için gerekli "Ders Transfer ve İntibak Formu" ilgili duyuruyla birlikte iletilir.</div>
+</div>
 </div>
 </div>
 <script data-part="footer" src="components.js"></script>
@@ -161,14 +330,36 @@
 <script src="script.js"></script>
 <!-- TAB DEĞİŞTİRME MANTIĞI -->
 <script>
-function activateGuideTab(tabId, updateHash){
-  const pane=document.getElementById(tabId);if(!pane||!pane.classList.contains('tab-pane'))return;
-  document.querySelectorAll('.tab-pane').forEach(e=>e.classList.toggle('active',e===pane));
-  document.querySelectorAll('.sidebar-menu .tab-btn').forEach(b=>{const on=(b.getAttribute('onclick')||'').includes("'"+tabId+"'");b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
-  if(updateHash){try{history.replaceState(null,'','#'+tabId)}catch(_){location.hash=tabId}}
+var currentProg='ka131';
+function tabBtns(){return Array.prototype.slice.call(document.querySelectorAll('.sidebar-menu .tab-btn'))}
+function btnFor(id){return tabBtns().filter(function(b){return (b.getAttribute('onclick')||'').indexOf("'"+id+"'")>-1})[0]}
+function firstTabOf(p){var b=tabBtns().filter(function(x){return x.dataset.prog===p})[0];return b?(b.getAttribute('onclick').match(/'([^']+)'/)||[])[1]:null}
+function setProgram(p){
+  currentProg=p;
+  document.querySelectorAll('.prog-switch button').forEach(function(b){var on=b.dataset.prog===p;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
+  tabBtns().forEach(function(b){b.hidden=!(b.dataset.prog===p||b.dataset.prog==='all')});
+}
+function activateGuideTab(tabId,updateHash){
+  var pane=document.getElementById(tabId);if(!pane||!pane.classList.contains('tab-pane'))return;
+  var btn=btnFor(tabId);
+  if(btn&&btn.dataset.prog&&btn.dataset.prog!=='all'&&btn.dataset.prog!==currentProg)setProgram(btn.dataset.prog);
+  document.querySelectorAll('.tab-pane').forEach(function(p){p.classList.remove('active')});
+  tabBtns().forEach(function(b){b.classList.remove('active');b.setAttribute('aria-pressed','false')});
+  pane.classList.add('active');
+  if(btn){btn.classList.add('active');btn.setAttribute('aria-pressed','true')}
+  if(updateHash&&history.replaceState)history.replaceState(null,'','#'+encodeURIComponent(tabId));
 }
 function openTab(evt,tabId){activateGuideTab(tabId,true)}
-document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.sidebar-menu .tab-btn').forEach(b=>b.setAttribute('aria-pressed',String(b.classList.contains('active'))));let tab=decodeURIComponent((location.hash||'').slice(1));if(tab)activateGuideTab(tab,false)});
+function openProgram(p){setProgram(p);var t=firstTabOf(p);if(t)activateGuideTab(t,true)}
+document.addEventListener('DOMContentLoaded',function(){
+  setProgram('ka131');
+  var tab=decodeURIComponent((location.hash||'').slice(1));
+  if(tab)activateGuideTab(tab,false);
+  else{var a=document.querySelector('.sidebar-menu .tab-btn.active');if(a)a.setAttribute('aria-pressed','true')}
+});
+window.addEventListener('hashchange',function(){var t=decodeURIComponent((location.hash||'').slice(1));if(t)activateGuideTab(t,false)});
 </script>
+<script src="data/forms.js"></script>
+<script src="forms.js"></script>
 </body>
 </html>
